@@ -3,6 +3,8 @@
 
 I build tools and data-driven systems, currently focused on AI Safety. 
 
+Feel free to checkout my [**Website**](https://tushar-r-tyagi.github.io) for projects, blogs and CV.
+
 ---
 - 🔭 I’m currently working on **Emergent AI Collusion in agentic settings**: [replication and interventions](https://github.com/Tushar-R-Tyagi/AI-Agentic-Collusion-Replication).
 
