@@ -8,8 +8,6 @@ Feel free to checkout my [**Website**](https://tushar-r-tyagi.github.io) for pro
 ---
 - 🔭 I’m currently working on **Emergent AI Collusion in agentic settings**: [replication and interventions](https://github.com/Tushar-R-Tyagi/AI-Agentic-Collusion-Replication).
 
-Most of my repositories reflect things I built to understand systems better. If something looks rough, it's probably because I'm still learning from it.
-
 ##  Open Source
 
 ### **[TheAlgorithms / Python](https://github.com)** `Merged`
