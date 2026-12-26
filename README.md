@@ -1,12 +1,9 @@
 <h1 align="left">Hello there 👋, I'm Tushar Tyagi</h1>
 
 
-I build tools and data-driven systems, currently focused on AI Safety. 
+I build tools and data-driven systems, currently working on [**DeferBench**](https://aisafety.builders/mentors/eyitayo-a) as a fellow at AI Safety for Builders. 
 
 Feel free to checkout my [**Website**](https://tushar-r-tyagi.github.io) for projects, blogs and CV.
-
----
-- 🔭 I’m currently working on **Emergent AI Collusion in agentic settings**: [replication and interventions](https://github.com/Tushar-R-Tyagi/AI-Agentic-Collusion-Replication).
 
 ##  Open Source
 
